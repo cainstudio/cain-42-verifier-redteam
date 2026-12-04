@@ -1,0 +1,73 @@
+{
+ "created_at": "2026-11-30T16:50:41Z",
+ "decidability": {
+  "n_per_salt": 360,
+  "paired_unit": "one world in a sparse cell",
+  "rule": "RSD-1 four-outcome decision with mean, 95% CI, MDE80 and n for 80% power",
+  "sesoi_primary": 0.25
+ },
+ "design": {
+  "K": 40,
+  "cap": 4800,
+  "deltas": [
+   0.15,
+   0.2
+  ],
+  "keep": 8,
+  "loadings": {
+   "homog": [
+    1,
+    1
+   ],
+   "mild": [
+    0.5,
+    1.5
+   ],
+   "strong": [
+    0,
+    2
+   ]
+  },
+  "noise_sd": 0.4,
+  "policies": [
+   "sia6",
+   "split",
+   "ctd",
+   "oracle"
+  ],
+  "reference_panel": 4,
+  "reps": 8,
+  "salts": 2,
+  "selection_budget": 2880,
+  "selection_share": 0.6,
+  "sesoi": 0.1,
+  "shared_sd": 0.8,
+  "true_candidates": 3,
+  "worlds": 60,
+  "z_gate": 2.2414,
+  "z_sia6": 1.6448536269514722
+ },
+ "engine_files": {
+  "cain/ctd/run.py": "3418d7b262f040b5f461b811fd6cba8db993bc46d1d07329436708940aa4e372",
+  "cain/dg7/run.py": "9fd5dcdfad03db3b5ee2baca1c1008db1fdb5d4eab0ad9a900d0430de0c20bf7",
+  "cain/sia5/run.py": "1dce9df86f54349b25daeb00ad5d79e43ddf5e3066de3289832c4d48215c68aa",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87"
+ },
+ "hypotheses": {
+  "H1": "paired CTD - SPLIT true promotions >= 0.25, CONFIRMED (SESOI 0.25)",
+  "H2": "CTD >= SIA-6 - 0.05 on mean true promotions",
+  "H3": "null worlds mean false <= 0.05; sparse precision >= 0.95",
+  "H4": "mean and max CTD budget <= 4800",
+  "H5": "strong loadings: paired SPLIT - SIA-6 <= -0.10 with 95% CI upper < 0",
+  "H6": "no shared shock: CTD >= SIA-6 - 0.20",
+  "H7": "H1-H6 repeat on the second salt"
+ },
+ "pilot_disclosure": "One unsealed pilot (2 salts x 10 worlds per cell) was run before this freeze. CTD promoted 2.433/2.200 true candidates against SIA-6 2.083/1.867 and SPLIT 1.650/1.500 at 4,177/4,196 evaluations; 6/7 hypotheses passed. H5 missed only because its 95% CI included zero at 10 worlds (salt 1 upper 0.03) while the point direction was -0.25/-0.35. No hypothesis, threshold, arm or design was changed after the pilot; the sealed run uses 60 worlds per cell and two fresh committed salts. Pilot verdict: PARTIAL.",
+ "prereg_sha256": "ecdfba3619da3803a4b0a3afcb108ddd667c907e0849151d436a68f91f927a56",
+ "question": "SIA-7F built a sharper control variate and lost end to end to SIA-6 because its fixed 60/40 selection/confirmation split plus a family-wise gate cost more power than the sharper estimate bought. If the bottleneck is the confirmation protocol, does replacing the fixed split with precision-targeted confirmation repair the negative, at the same 4,800-evaluation cap?",
+ "salt_commitment": "854429de418b1e6f0cd2cfa918f7126b683564f3063ab7c29b871a28be85e818",
+ "schema": "cain42.ctd.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "CTD",
+ "title": "Confirm-to-decide: the confirmation protocol, not the estimator, was the ceiling"
+}

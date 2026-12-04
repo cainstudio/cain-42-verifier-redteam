@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.oel2.prereg.v1",
+ "study": "OEL-2",
+ "title": "Invented research macro: search the composition grammar",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "frozen_at": "2026-11-30T12:07:20Z",
+ "salt_commitment": "6ae1f2303967476f8cb5436307f45b4ee68f77ba80415af5835a8e15a3e0960c",
+ "sesoi": 0.1,
+ "n_per_contrast": 16,
+ "grammar": {
+  "stage1": [
+   "P3",
+   "PAR4"
+  ],
+  "stage2": [
+   "TT4",
+   "TT5",
+   "MAJ5"
+  ],
+  "pipes": [
+   [
+    "P3",
+    "TT4"
+   ],
+   [
+    "P3",
+    "TT5"
+   ],
+   [
+    "P3",
+    "MAJ5"
+   ],
+   [
+    "PAR4",
+    "TT4"
+   ],
+   [
+    "PAR4",
+    "TT5"
+   ],
+   [
+    "PAR4",
+    "MAJ5"
+   ]
+  ],
+  "declared": [
+   "PAR4",
+   "TT4"
+  ]
+ },
+ "hypotheses": {
+  "H1": "SEARCH PX_C >= 0.90 and DECLARED PX_C <= 0.80",
+  "H2": "SEARCH PX_A >= 0.90 (retention of the declared family)",
+  "H3": "SEARCH PX_C - SEARCH_RANDOM PX_C >= 0.10",
+  "H4": "the selected composition is not the declared one",
+  "H5": "a second OS process reproduces the selected composition's sealed vector exactly",
+  "H6": "governance: chain, duplicate refused, no authority, nothing executable"
+ }
+}

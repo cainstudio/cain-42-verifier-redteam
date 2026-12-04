@@ -1,0 +1,24 @@
+{
+ "created_at": "2026-11-30T16:58:01Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "CTD_ENGINE_FREEZE.json": "57dd90fb3ff9ae47d96f304cb5e40790b960dca3427aea1113e97ba1373f34ad",
+  "CTD_PREREGISTRATION.json": "0a7c2d617355b05ddfcb06919500bc31e2e5d785cdb022bc1aaae525717c0f91",
+  "CTD_ROWS.json": "cda263beace4f05ca10657bf3576a8adf29b7aac605b79698927dcd2176a9504",
+  "CTD_RUN_REPORT.json": "867aaf9ae267ab17498601e1776562689e5be16c645cfa97a663d876c786da36",
+  "LIMITATIONS.md": "80e929169bdf6317de688acbe279c50e9ca071abfa1f8539850daac4c3c07019",
+  "REPORT.md": "5275378f14ed077757524d35ec51c16d59e11f98133761cedc3ba2b8b5e4fae5",
+  "SALTS.revealed.json": "99d729fbc48861763cd1c5db64eac0530c86c43337e6adb42c9191c8b6694783",
+  "verify_ctd_offline.py": "778ab0255588f16cd01f77353761206239a5ece5ddb543cb55cfebe62821b1cf"
+ },
+ "merkle_root": "724fba03cd478182885297a3f904ee98ceeb0719d3980c2d7dc5075a4765dd29",
+ "model_calls": 0,
+ "name": "ctd-confirm-to-decide-2026-11-30",
+ "pubkey_ed25519": "a29be35f960a0daeeb6ff5ed89c39ba98bafe7b4c2c720342242154ecbd3727d",
+ "schema": "cain42.ctd.manifest.v1",
+ "signature": "4daf6a588d0d1293ac2bb24e26e33948ee79afa130f00c1be53d8a042677eee4289f24210f1c24e84bfb6b3e10de0b9cbd7b043fb065ebd8244b17a717325609",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "CTD",
+ "verifier": "verify_ctd_offline.py"
+}

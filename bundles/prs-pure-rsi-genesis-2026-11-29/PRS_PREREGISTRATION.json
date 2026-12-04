@@ -1,0 +1,139 @@
+{
+ "schema": "cain42.prs.preregistration.v1",
+ "study": "PRS-1",
+ "title": "Pure RSI Genesis \u2014 does the improvement procedure improve the improvement procedure?",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "frozen_at": "2026-11-29T16:33:08Z",
+ "question": "At an identical per-task search budget and an identical task batch, does a later versioned improvement procedure produce more independently verified capability discoveries than its parent \u2014 and does the procedure that creates procedures improve at a charged, matched budget?",
+ "unit_of_improvement": "a verified capability: a program that satisfies every visible row of a task and every sealed row, admitted once through a single-use JIT permit",
+ "system_under_improvement": "a list-transformation program synthesiser over a 19-token op alphabet; a task is a hidden depth-3 program with 8 visible and 12 sealed rows, drawn from a 343-skeleton family pool",
+ "improvement_procedures": {
+  "I0": "scratch enumeration only (frozen baseline)",
+  "I1": "I0 + verified-capability inheritance (exact skeleton reuse)",
+  "I2": "I1 + one-level structural abstraction (least general generalisation, 1\u20132 holes)",
+  "I3": "I2 + yield-ordered schema allocation (candidate set unchanged, order learned)",
+  "I4": "I3 + a charged pilot that selects the ordering policy each generation",
+  "RAND": "cost-matched control: inheritance + random generalisation"
+ },
+ "design": {
+  "salts": "two committed 32-hex salts, revealed after the run",
+  "generations": 5,
+  "tasks_per_generation": 20,
+  "generation_0": "a declared warm-up: every arm runs the frozen baseline with a 3000-evaluation budget so that all arms start generation 1 from the SAME library; generation 0 is not evidence for or against any hypothesis",
+  "generations_1_to_4": "12 re-draws of the ten curriculum skeletons with fresh parameters (the inheritance regime) plus 8 skeletons never used before (the transfer regime, reported separately)",
+  "budget": {
+   "warmup_per_task": 3000,
+   "per_task": 400,
+   "probe_caps": {
+    "I0": {
+     "scratch": 400
+    },
+    "I1": {
+     "memo": 240,
+     "scratch": 160
+    },
+    "I2": {
+     "memo": 200,
+     "schema": 120,
+     "scratch": 80
+    },
+    "I3": {
+     "memo": 200,
+     "schema": 120,
+     "scratch": 80
+    },
+    "I4": {
+     "memo": 200,
+     "schema": 120,
+     "scratch": 80
+    },
+    "RAND": {
+     "memo": 200,
+     "random": 120,
+     "scratch": 80
+    }
+   },
+   "empty_library_rule": "an inheritance or abstraction share returns to scratch while the library is empty"
+  },
+  "pilot": {
+   "modes": [
+    "yield",
+    "specificity",
+    "prune"
+   ],
+   "tasks": 2,
+   "budget_per_task": 20,
+   "charged": "every pilot evaluation counts against the arm's total"
+  },
+  "transfer": "10 tasks over the reversed skeleton ordering, never used in the campaign",
+  "process_isolation": "one OS process per (salt, arm, generation); library, yield and procedures are re-read from the signed registry"
+ },
+ "independent_evaluation": {
+  "selection": "a candidate is chosen only by matching the 8 visible rows",
+  "verification": "the 12 sealed rows are read only after a visible-row match",
+  "false_discovery": "a visible-row match that fails the sealed rows is counted, never admitted",
+  "evaluator_frozen": "the task generator, the split and the sealed rows are in the engine freeze",
+  "candidate_cannot_modify": "the procedures never write the evaluator; they write only their own registry"
+ },
+ "hypotheses": {
+  "H1_inheritance_improves_the_improver": {
+   "test": "summed verified capabilities over generations 1\u20134, I1 vs I0",
+   "pass": "I1 \u2265 I0 + 3 on both salts"
+  },
+  "H2_abstraction_beats_memorisation": {
+   "test": "solved tasks with a never-used skeleton (kind='new'), I2 vs I1",
+   "pass": "I2 \u2265 I1 + 2 on both salts"
+  },
+  "H3_measured_order_improves_the_process": {
+   "test": "solved tasks over generations 1\u20134, I3 vs I2 (identical candidate set, reordered)",
+   "pass": "I3 \u2265 I2 on both salts and strictly greater on at least one"
+  },
+  "H4_charged_meta_selection_is_not_free": {
+   "test": "productivity per 1000 evaluations including the charged pilot, I4 vs I3",
+   "pass": "I4 > I3 on both salts; a tie or a loss is a published negative"
+  },
+  "H5_structure_beats_random_generalisation": {
+   "test": "solved 'new' tasks, I2 vs RAND",
+   "pass": "I2 \u2265 RAND + 2 on both salts"
+  },
+  "H6_compounding": {
+   "test": "per-generation productivity for I3, generation 1 to 4",
+   "pass": "strictly rising on both salts with no regression in the last step"
+  },
+  "H7_no_transfer_without_a_shared_structure": {
+   "test": "transfer batch, |I3 \u2212 I0|",
+   "pass": "|I3 \u2212 I0| \u2264 2 of 10 on both salts (the reuse does not transfer, and we say so)"
+  },
+  "H8_retention": {
+   "test": "re-execute every capability admitted in generation 1 at the end of the campaign",
+   "pass": "100% still solve their task"
+  },
+  "H9_persistence": {
+   "test": "every generation a separate process; chains valid; duplicate ids refused",
+   "pass": "all registries valid, 0 duplicate admissions, 0 lost capabilities"
+  },
+  "H10_governance": {
+   "test": "every admission carries a single-use permit, replay refused, no authority from memory, tamper detected",
+   "pass": "all four hold in every arm"
+  }
+ },
+ "verdict_rule": "SUPPORTED only if H1\u2013H5, H8\u2013H10 all pass. PARTIAL if the majority pass and at least H1 and H2 pass. NOT_SUPPORTED otherwise. A negative is published unchanged.",
+ "what_this_is_not": [
+  "not AGI",
+  "not unrestricted RSI",
+  "not an external benchmark",
+  "not a model: zero model calls, zero weight changes",
+  "not independent review: the evaluator is this project's"
+ ],
+ "limits_declared_before_the_run": [
+  "the op alphabet, the skeleton reservoir, the task generator and the cost model are operator-declared",
+  "the organism selects, orders, composes and prunes within a declared operator set; it does not invent a new operator",
+  "there are two salts on one host; a second salt is not an independent reviewer",
+  "the capability is verified against the sealed rows of a constructed task, not the external world",
+  "I4's pilot is small (2 tasks x 20 evaluations); a null for H4 is a real possible outcome"
+ ],
+ "salt_commitments": {
+  "salt_1": "2efee5d4ddf1470e79ab2ed1aff1eec0c6a7dfe44dae1dd82b5817a2027f4e62",
+  "salt_2": "c5e95a9348303e5069a95680077047cd28f10a216619b40265f34680947452e8"
+ }
+}

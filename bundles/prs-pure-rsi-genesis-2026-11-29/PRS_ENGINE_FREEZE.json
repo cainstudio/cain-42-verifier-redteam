@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.prs.engine_freeze.v1",
+ "study": "PRS-1",
+ "frozen_at": "2026-11-29T16:33:08Z",
+ "files": {
+  "cain/pure_rsi/__init__.py": "e2d5a729a2abed13d97210fdba38ae2f3850844810a0377d1a9c6b90611e0269",
+  "cain/pure_rsi/dsl.py": "c2b374d493a35f1a5df6a50457d4006902b9abe21ec07f0941bc17e6cd37f530",
+  "cain/pure_rsi/abstraction.py": "8614da66e132519db937de46462d9f94af190e53dd563c46e7eb6f6de11dd8a1",
+  "cain/pure_rsi/procedures.py": "5d190d5845bbee410c896f7e49e6b259bb15395841da114a7738889466488951",
+  "cain/pure_rsi/campaign.py": "7fd6680c1b5748be844d57a84e70016bf203923f28cdaffed1dbf6d77cd2e2ac",
+  "cain/pure_rsi/memory.py": "38c642daad852ea207f03ea28339c73ee472835da2369c22cb718e4068db5769",
+  "cain/pure_rsi/run.py": "ee0c73079e3a7f7de4ab03aea29bb10cd94cd679e3dabcb848e3b39654e2170f"
+ },
+ "prereg_sha256": "e041c4c07ae3382f0af237fee32c207b7b5f026d1f3038cf608815d99784a02b",
+ "salt_commitments": {
+  "salt_1": "2efee5d4ddf1470e79ab2ed1aff1eec0c6a7dfe44dae1dd82b5817a2027f4e62",
+  "salt_2": "c5e95a9348303e5069a95680077047cd28f10a216619b40265f34680947452e8"
+ }
+}

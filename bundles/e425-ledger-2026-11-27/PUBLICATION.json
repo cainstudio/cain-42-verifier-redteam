@@ -1,0 +1,21 @@
+{
+ "schema": "cain42.ledger.publication.v1",
+ "evolution": "E425-L",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-27T16:12:56Z",
+ "verdict": "EQUAL_EXPERIENCE_LEDGER_VERIFIED",
+ "merkle_root": "6970134b9fabcbe3c0236072d0a5fb0346fdf78048b45c7ed04d21990ed8ce61",
+ "seal": "OMEGA-000000589",
+ "seal_number": 589,
+ "seal_verdict": "ALLOWED",
+ "verifier": "verify_ledger_offline.py",
+ "verifier_checks": "18/18",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed substrates; deterministic agents, not LLM agents; 0 model calls.",
+  "Parity is measured on solved tasks, not wall-clock or cost.",
+  "The ledger reads published snapshots and seals; it does not re-run the studies.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI."
+ ]
+}

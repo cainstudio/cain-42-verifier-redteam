@@ -1,0 +1,13 @@
+{
+ "files": {
+  "cain/ctd/run.py": "3418d7b262f040b5f461b811fd6cba8db993bc46d1d07329436708940aa4e372",
+  "cain/dg7/run.py": "9fd5dcdfad03db3b5ee2baca1c1008db1fdb5d4eab0ad9a900d0430de0c20bf7",
+  "cain/sia5/run.py": "1dce9df86f54349b25daeb00ad5d79e43ddf5e3066de3289832c4d48215c68aa",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87"
+ },
+ "frozen_at": "2026-11-30T16:50:41Z",
+ "prereg_sha256": "ecdfba3619da3803a4b0a3afcb108ddd667c907e0849151d436a68f91f927a56",
+ "salt_commitment": "854429de418b1e6f0cd2cfa918f7126b683564f3063ab7c29b871a28be85e818",
+ "schema": "cain42.ctd.engine_freeze.v1",
+ "study": "CTD"
+}

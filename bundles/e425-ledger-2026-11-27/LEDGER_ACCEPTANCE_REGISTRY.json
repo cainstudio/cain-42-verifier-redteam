@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.ledger.acceptance.v1",
+ "verdict": "EQUAL_EXPERIENCE_LEDGER_VERIFIED",
+ "criteria": {
+  "H1_equal_experience_parity": "SUPPORTED",
+  "H2_content_exception": "SUPPORTED",
+  "H3_bounded_combination_gain": "SUPPORTED",
+  "H4_axes_classified": "SUPPORTED",
+  "H5_evidence_integrity": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "all_pass": true
+}

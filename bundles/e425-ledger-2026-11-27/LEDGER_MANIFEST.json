@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.ledger.manifest.v1",
+ "evolution": "E425-L",
+ "label": "EQUAL_EXPERIENCE_LEDGER_VERIFIED",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T16:10:32Z",
+ "files": {
+  "LEDGER_ACCEPTANCE_REGISTRY.json": "2974fb8acc971a6f58d7f464b063a382c677d73b634e9a0c74fde5a7c826c400",
+  "LEDGER_DEVIATIONS.json": "1ab111b35a51e9729ca7ee1bd861b17dd4a7b6745d53630565aa323b76958581",
+  "LEDGER_EXTERNAL_REVIEW_STATUS.json": "12ea75c00da70768cbc5e5419b9aeb84f4a2d28c439088c04443824c33b68d21",
+  "LEDGER_FINAL_REPORT.md": "2a0b2e159113e2189dcc5b55bae2d9d6e6ac48327329fdb466700ef5de59486d",
+  "LEDGER_LIMITATIONS.md": "1fdd6aaff4bc38fd4dfc71da1e0a41d649aeb80126b7aa179231f32e9a44e796",
+  "LEDGER_NEXT_PLAN.md": "fef18e4921cabf2c81bee215514fa3b23396c3cbeef47de0536066f2c95217a2",
+  "LEDGER_PREREGISTRATION.json": "bf817a8d17b11c98242b0ce6cd58ab228dd9a721a7551894e911914e852a7f60",
+  "LEDGER_PREREGISTRATION_FREEZE.json": "bdf73d03a76ee4bedc60a8c3051a5fc9d1224ad266dba43ec335fc3725e3aaa5",
+  "LEDGER_PUBKEY.pem": "21dd23c6c2aeee1b9e370ef25d7e024d46a358b7df641f569f548d70d80fe8d0",
+  "LEDGER_PUBLIC_SUMMARY.md": "5752c0df4609ac16de2ef1da853e0da4c136a8d0ffd2a81efab798eaed62692a",
+  "LEDGER_RUN_REPORT.json": "d52d42186c21b540cbc30ad1cea05f17a0bbcf02ef157c2bf9f9b94373f2cf17",
+  "LEDGER_SOURCES.json": "0df65b8dbf608c2e3a693996b40813f343e4f4ed588ea841a0df4617f041f2c5",
+  "SMF_ARMS.json": "1350dffc7984b05bece542435487281f6f9502c0c3ba39436f160e462dcb62a2",
+  "verify_ledger_offline.py": "ff326a43b234f872bb4bed71fb5f333f45df7aed58f7448cd018a3aab8d6d9ac"
+ },
+ "merkle_root": "6970134b9fabcbe3c0236072d0a5fb0346fdf78048b45c7ed04d21990ed8ce61",
+ "pubkey_ed25519": "1a1d31f7fef35c04b0edcd50d2159bdc651e1664dde8df71b9bbc126457335ae",
+ "pubkey_fingerprint": "1a1d31f7fef35c04",
+ "key_note": "self-generated (integrity, not identity)",
+ "headline": {
+  "verdict": "EQUAL_EXPERIENCE_LEDGER_VERIFIED",
+  "parity_studies": 3,
+  "parity_gaps": [
+   0,
+   0,
+   0
+  ],
+  "content_gap": 0.25,
+  "portfolio_gain_salt2": 0.0416666667,
+  "sealed_studies": 8,
+  "model_calls": 0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "signature": "67208d06a94d14da8e91ecf45316a079f85ee8c7e608e4b9699252590c44be2e5f273a35f1f48a45f7d1aa7eeb16e2bcb95ff3e5c758fd865c1134c1f2d1f408"
+}

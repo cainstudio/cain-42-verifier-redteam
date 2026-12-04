@@ -1,0 +1,37 @@
+{
+ "schema": "cain42.ledger.preregistration.v1",
+ "evolution": "LEDGER",
+ "written_at": "2026-11-27T16:09:55Z",
+ "head_at_freeze": "f97cb95d7be39b17eab40e19792d324a2e050ecb",
+ "title": "The equal-experience ledger",
+ "kind": "synthesis of published sealed results (no new experiments)",
+ "sources": [
+  "E419-S",
+  "SMF",
+  "E422-M",
+  "E420-M",
+  "PRSI",
+  "E423-R",
+  "E422-N",
+  "E423-N"
+ ],
+ "hypotheses": {
+  "H1_equal_experience_parity": "every same-experience control is within 2 solved tasks of the colony (E419-S, SMF, E422-M)",
+  "H2_content_exception": "E420-M generation 3 colony - solo >= 0.10",
+  "H3_bounded_combination_gain": "PRSI portfolio <= best single on salt 1, > best single by <= 0.05 on salt 2, and ties top-1 there",
+  "H4_axes_classified": "E422-N is efficiency and E423-N is safety, not capability",
+  "H5_evidence_integrity": "every cited bundle is sealed ALLOWED and its snapshot verdict exists",
+  "H6_external_review": "no external reviewer (BLOCKED)"
+ },
+ "verdict_rule": "EQUAL_EXPERIENCE_LEDGER_VERIFIED iff H1-H5 SUPPORTED (H6 BLOCKED); otherwise NOT_SUPPORTED",
+ "engine_sha256": {
+  "cain/equal_experience_ledger/run.py": "5de64b7a3fd9e4871f444c3564addaf2c166909b8f2b2c48aaf4c007b74d039c"
+ },
+ "note": "The numerical plan is post-hoc to the cited published results; the ledger does not re-run them.",
+ "limits": [
+  "Constructed substrates; deterministic agents, not LLM agents; 0 model calls.",
+  "Parity is solved tasks, not wall-clock or cost.",
+  "Record-level synthesis: the cited studies are not re-executed.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI."
+ ]
+}

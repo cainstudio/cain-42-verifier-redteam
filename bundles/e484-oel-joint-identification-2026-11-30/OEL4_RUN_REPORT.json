@@ -1,0 +1,224 @@
+{
+ "schema": "cain42.oel3.report.v1",
+ "study": "OEL-3",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T14:40:24Z",
+ "model_calls": 0,
+ "salt_commitment": "f6821e83262f45cb6a5fdfefbb8aebc5548d63a42c860cda0ada3ccb26e362ad",
+ "rows_sha256": "6045b76ef87510d8efb355f7f6650049c3a91073aa5d0ae5e41982a86eef5b64",
+ "results": {
+  "primary": {
+   "procs": {
+    "MARG": {
+     "sealed": {
+      "PX_A": 1.0,
+      "PX_C": 0.74583333,
+      "PX_E": 0.8775,
+      "PX_N": 0.99958333
+     },
+     "pairs_evaluated": 0
+    },
+    "JOINT": {
+     "sealed": {
+      "PX_A": 1.0,
+      "PX_C": 0.99208333,
+      "PX_E": 1.0,
+      "PX_N": 0.99958333
+     },
+     "pairs_evaluated": 1524096
+    },
+    "RANDJ": {
+     "sealed": {
+      "PX_A": 1.0,
+      "PX_C": 0.908125,
+      "PX_E": 1.0,
+      "PX_N": 0.99958333
+     },
+     "pairs_evaluated": 190464
+    }
+   },
+   "decide": {
+    "PX_A": {
+     "n": 24,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mde80": 0.0,
+     "required_n_80pct_for_SESOI": 0,
+     "outcome": "INFORMATIVE_NULL"
+    },
+    "PX_C": {
+     "n": 24,
+     "mean": 0.24625,
+     "ci95": [
+      0.222905,
+      0.269595
+     ],
+     "mde80": 0.033374,
+     "required_n_80pct_for_SESOI": 3,
+     "outcome": "CONFIRMED"
+    },
+    "PX_E": {
+     "n": 24,
+     "mean": 0.1225,
+     "ci95": [
+      0.078546,
+      0.166454
+     ],
+     "mde80": 0.062836,
+     "required_n_80pct_for_SESOI": 10,
+     "outcome": "CONFIRMED"
+    },
+    "PX_N": {
+     "n": 24,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mde80": 0.0,
+     "required_n_80pct_for_SESOI": 0,
+     "outcome": "INFORMATIVE_NULL"
+    }
+   }
+  },
+  "replication": {
+   "procs": {
+    "MARG": {
+     "sealed": {
+      "PX_A": 0.99458333,
+      "PX_C": 0.79520833,
+      "PX_E": 1.0,
+      "PX_N": 0.99104167
+     },
+     "pairs_evaluated": 0
+    },
+    "JOINT": {
+     "sealed": {
+      "PX_A": 0.99458333,
+      "PX_C": 0.98479167,
+      "PX_E": 1.0,
+      "PX_N": 0.99104167
+     },
+     "pairs_evaluated": 1524096
+    },
+    "RANDJ": {
+     "sealed": {
+      "PX_A": 0.99458333,
+      "PX_C": 0.88041667,
+      "PX_E": 1.0,
+      "PX_N": 0.99104167
+     },
+     "pairs_evaluated": 190464
+    }
+   },
+   "decide": {
+    "PX_A": {
+     "n": 24,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mde80": 0.0,
+     "required_n_80pct_for_SESOI": 0,
+     "outcome": "INFORMATIVE_NULL"
+    },
+    "PX_C": {
+     "n": 24,
+     "mean": 0.189583,
+     "ci95": [
+      0.175625,
+      0.203542
+     ],
+     "mde80": 0.019955,
+     "required_n_80pct_for_SESOI": 1,
+     "outcome": "CONFIRMED"
+    },
+    "PX_E": {
+     "n": 24,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mde80": 0.0,
+     "required_n_80pct_for_SESOI": 0,
+     "outcome": "INFORMATIVE_NULL"
+    },
+    "PX_N": {
+     "n": 24,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mde80": 0.0,
+     "required_n_80pct_for_SESOI": 0,
+     "outcome": "INFORMATIVE_NULL"
+    }
+   }
+  }
+ },
+ "governance": {
+  "primary": {
+   "chain_ok": true,
+   "entries": 3,
+   "head": "919a3060906dd00adcd36da903c78ddf9b36431c7574ed9ce0cf4085c73cbc28",
+   "duplicate": "DUPLICATE_REFUSED",
+   "grants_authority_any": false,
+   "executable_any": false
+  },
+  "replication": {
+   "chain_ok": true,
+   "entries": 3,
+   "head": "d57f252b6d41dbea1c19ee9ab7f5a02982db787f9828e50ca23e5fd0778cbe90",
+   "duplicate": "DUPLICATE_REFUSED",
+   "grants_authority_any": false,
+   "executable_any": false
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "pass": true
+  },
+  "H2": {
+   "pass": true
+  },
+  "H3": {
+   "pass": false
+  },
+  "H4": {
+   "pass": true
+  },
+  "H5": {
+   "pass": false,
+   "joint_mean": 0.99524305,
+   "randj_mean": 0.96385417
+  },
+  "H6": {
+   "pass": true,
+   "second_process": {
+    "ok": true,
+    "vector": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "local": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "H7": {
+   "pass": true
+  }
+ },
+ "verdict": "JOINT_IDENTIFICATION_PARTIAL"
+}

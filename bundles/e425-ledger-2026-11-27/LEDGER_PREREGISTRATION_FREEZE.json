@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.ledger.preregistration_freeze.v1",
+ "evolution": "LEDGER",
+ "frozen_at": "2026-11-27T16:09:55Z",
+ "preregistration_sha256": "bf817a8d17b11c98242b0ce6cd58ab228dd9a721a7551894e911914e852a7f60",
+ "engine_sha256": {
+  "cain/equal_experience_ledger/run.py": "5de64b7a3fd9e4871f444c3564addaf2c166909b8f2b2c48aaf4c007b74d039c"
+ },
+ "head_at_freeze": "f97cb95d7be39b17eab40e19792d324a2e050ecb"
+}

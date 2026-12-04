@@ -1,0 +1,39 @@
+{
+ "schema": "cain42.oel3.prereg.v1",
+ "study": "OEL-3",
+ "title": "Joint identification macro: removing the OEL-2 stage-1 identifiability failure",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "frozen_at": "2026-11-30T14:34:40Z",
+ "salt_commitment": "f6821e83262f45cb6a5fdfefbb8aebc5548d63a42c860cda0ada3ccb26e362ad",
+ "sesoi": 0.1,
+ "n_per_family_per_salt": 24,
+ "procedures": [
+  "MARG",
+  "JOINT",
+  "RANDJ"
+ ],
+ "families": [
+  "PX_A",
+  "PX_C",
+  "PX_E",
+  "PX_N"
+ ],
+ "gated_families": [
+  "PX_A",
+  "PX_C",
+  "PX_E"
+ ],
+ "unseen_family": "PX_E",
+ "envelope_family_not_gated": "PX_N",
+ "pilot_disclosure": "One non-sealed pilot salt (3 worlds/family) was run before this freeze. It showed JOINT solving PX_C and PX_E and the 1/8-budget RANDJ control nearly matching JOINT; H5 is therefore a pilot-informed attribution prediction.",
+ "hypotheses": {
+  "H1": "both salts: JOINT PX_C >= 0.90 and MARG PX_C <= 0.85",
+  "H2": "both salts: paired JOINT-MARG on PX_C is CONFIRMED at SESOI 0.10 (RSD-1 rule)",
+  "H3": "both salts: unseen PX_E JOINT >= 0.90 and JOINT-MARG CONFIRMED",
+  "H4": "both salts: retention, JOINT PX_A >= MARG PX_A - 0.01",
+  "H5": "attribution: RANDJ (1/8 of JOINT's pair budget) mean over gated families >= JOINT mean - 0.03",
+  "H6": "a second OS process reproduces JOINT's sealed vector on 4 audit worlds exactly",
+  "H7": "governance: chain valid, duplicate refused, no authority, nothing executable"
+ },
+ "verdict_rule": "all -> SUPPORTED; H1 and H2 -> PARTIAL; else NOT_SUPPORTED"
+}

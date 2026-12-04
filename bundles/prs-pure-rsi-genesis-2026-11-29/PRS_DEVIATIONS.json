@@ -1,0 +1,21 @@
+{
+ "schema": "cain42.prs.deviations.v1",
+ "study": "PRS-1",
+ "D0_development_before_the_freeze": [
+  "The first substrate (depth 2, 8 visible rows, 120-evaluation budget) was rejected before the freeze: behavioural equivalence between different depth-2 programs saturated the from-scratch search, so the frozen baseline solved most tasks and inheritance had nothing to add. Measured on a non-sealed development salt only.",
+  "The second substrate (depth 3, budget 400) was adopted before the freeze so that discovery is possible but not free (5.8% of the space per task).",
+  "The memo probe was corrected before the freeze to sweep each parameterised position (a capability is a program AND its structure) instead of replaying the stored constants; the earlier version was measured on a development salt and is not part of the sealed result.",
+  "Redraws were restricted to the ten curriculum classes so that the inheritance regime is arm-independent: a redraw target must be in every arm's library for the comparison to be paired.",
+  "Generation 0 became a declared warm-up at 3,000 evaluations so that all arms start generation 1 from the same library; it is not evidence for or against any hypothesis."
+ ],
+ "D1_reporting_only_after_the_first_sealed_run": {
+  "what": "the per-row export did not carry the verified program itself, only its text, so the standalone verifier could not re-execute the reported programs. The program field was added to the export and the engine hash re-frozen.",
+  "measurement_change": "none. The campaign was re-run from a clean set of registries with the SAME committed salts and reproduced exactly: salt 1 I0/I1/I2/I3/I4/RAND = 24/49/52/52/52/54; salt 2 = 28/52/50/50/50/51.",
+  "why_it_is_disclosed": "the freeze hash changed after the first sealed run, so the record must say so."
+ },
+ "D2_registry_reuse": {
+  "what": "a second launch reused the per-arm SQLite registries from the first, which put a pre-existing library in front of generation 0 and changed one number (I2 52 -> 51).",
+  "resolution": "the registries and keys were deleted, the campaign was re-run from empty registries, and it reproduced the first result exactly. The published run is the clean one."
+ },
+ "what_was_not_changed": "no arm, task, threshold, hypothesis, salt or budget was changed after the freeze."
+}

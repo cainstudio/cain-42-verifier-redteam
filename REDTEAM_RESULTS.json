@@ -1,0 +1,74 @@
+[
+ {
+  "bundle": "csp2-protocol-replication-2026-11-30",
+  "clean_exit": 0,
+  "tampered_exit": 1,
+  "tampered_file": "CSP2_ENGINE_FREEZE.json",
+  "rejected": true,
+  "verifier": "verify_csp2_offline.py",
+  "tail": "json.decoder.JSONDecodeError: Expecting ',' delimiter: line 5 column 88 (char 280)"
+ },
+ {
+  "bundle": "ctd-confirm-to-decide-2026-11-30",
+  "clean_exit": 0,
+  "tampered_exit": 1,
+  "tampered_file": "CTD_ENGINE_FREEZE.json",
+  "rejected": true,
+  "verifier": "verify_ctd_offline.py",
+  "tail": "}"
+ },
+ {
+  "bundle": "dg7-decision-grade-2026-11-30",
+  "clean_exit": 0,
+  "tampered_exit": 1,
+  "tampered_file": "DG7_ENGINE_FREEZE.json",
+  "rejected": true,
+  "verifier": "verify_dg7_offline.py",
+  "tail": "}"
+ },
+ {
+  "bundle": "e425-ledger-2026-11-27",
+  "clean_exit": 0,
+  "tampered_exit": 1,
+  "tampered_file": "LEDGER_ACCEPTANCE_REGISTRY.json",
+  "rejected": true,
+  "verifier": "verify_ledger_offline.py",
+  "tail": "VERIFY FAILED: file hashes"
+ },
+ {
+  "bundle": "e483-oel-invented-macro-2026-11-30",
+  "clean_exit": 0,
+  "tampered_exit": 1,
+  "tampered_file": "OEL3_ENGINE_FREEZE.json",
+  "rejected": true,
+  "verifier": "verify_oel3_offline.py",
+  "tail": "}"
+ },
+ {
+  "bundle": "e484-oel-joint-identification-2026-11-30",
+  "clean_exit": 0,
+  "tampered_exit": 1,
+  "tampered_file": "OEL4_ENGINE_FREEZE.json",
+  "rejected": true,
+  "verifier": "verify_oel4_offline.py",
+  "tail": "}"
+ },
+ {
+  "bundle": "prs-pure-rsi-genesis-2026-11-29",
+  "clean_exit": 0,
+  "tampered_exit": 1,
+  "tampered_file": "PRS_DEVIATIONS.json",
+  "rejected": true,
+  "verifier": "verify_prs_offline.py",
+  "tail": "}"
+ },
+ {
+  "bundle": "rsd-rsi-decidability-2026-11-30",
+  "clean_exit": 0,
+  "tampered_exit": 1,
+  "tampered_file": "LIMITATIONS.md",
+  "rejected": true,
+  "verifier": "verify_rsd_offline.py",
+  "tail": "}"
+ }
+]

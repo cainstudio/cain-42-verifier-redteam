@@ -1,0 +1,20 @@
+{
+ "salt1": {
+  "FULL": 72,
+  "GENERALIST": 72,
+  "ISOLATED": 1,
+  "MEMORY_LOSS_CHURN": 43,
+  "DEPTH_LIMITED": 26,
+  "NO_ADMISSION": 30,
+  "PRIMITIVES": 1
+ },
+ "salt2": {
+  "FULL": 72,
+  "GENERALIST": 72,
+  "ISOLATED": 0,
+  "MEMORY_LOSS_CHURN": 45,
+  "DEPTH_LIMITED": 24,
+  "NO_ADMISSION": 30,
+  "PRIMITIVES": 0
+ }
+}
